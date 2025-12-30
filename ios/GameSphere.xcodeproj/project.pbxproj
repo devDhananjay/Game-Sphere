@@ -1,0 +1,1464 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00E356F31AD99517003FC87E /* GameSphereTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* GameSphereTests.m */; };
+		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		1818CB7D2AC69065000FE731 /* main.jsbundle in Resources */ = {isa = PBXBuildFile; fileRef = 1818CB7C2AC69065000FE731 /* main.jsbundle */; };
+		184136E82B1DA6D000AF6F3C /* Audiowide-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 184136E72B1DA6D000AF6F3C /* Audiowide-Regular.ttf */; };
+		184136E92B1DA7F100AF6F3C /* assets in Resources */ = {isa = PBXBuildFile; fileRef = 184FFDF72ACD4654005AC3F0 /* assets */; };
+		23F65BEBC2254A41B765DF31 /* Montserrat-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 255233F1568F49C184B74B19 /* Montserrat-Light.ttf */; };
+		528B858E86263E3D06F4C12B /* Pods_GameSphere.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ADAEF56FDBFDC900FEA32718 /* Pods_GameSphere.framework */; };
+		5354F4AE1C614DBCBE233DAE /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 325743E443B04E6BA3695514 /* Montserrat-Bold.ttf */; };
+		6E743BCFC64F47169C494EA8 /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A02D66B74B7F40AAA3342A80 /* Montserrat-Medium.ttf */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		D505B937C25B4EE7B9704F80 /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F1241E06F48E4540874EB457 /* Montserrat-Regular.ttf */; };
+		D57DB083FDA23D3694385C42 /* Pods_GameSphere_GameSphereTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B557E8F7EC2143B692EAF909 /* Pods_GameSphere_GameSphereTests.framework */; };
+		D63B70DFC58A436CB1896BA4 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 36CE9893054F445BAD701415 /* Montserrat-SemiBold.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		00E356F41AD99517003FC87E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 13B07F861A680F5B00A75B9A;
+			remoteInfo = GameSphere;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E356EE1AD99517003FC87E /* GameSphereTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GameSphereTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00E356F21AD99517003FC87E /* GameSphereTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GameSphereTests.m; sourceTree = "<group>"; };
+		0FD3340E9EEBDA079A231047 /* Pods-GameSphere-GameSphereTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GameSphere-GameSphereTests.debug.xcconfig"; path = "Target Support Files/Pods-GameSphere-GameSphereTests/Pods-GameSphere-GameSphereTests.debug.xcconfig"; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* GameSphere.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GameSphere.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = GameSphere/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = GameSphere/AppDelegate.mm; sourceTree = "<group>"; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = GameSphere/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = GameSphere/Info.plist; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = GameSphere/main.m; sourceTree = "<group>"; };
+		1818CB7C2AC69065000FE731 /* main.jsbundle */ = {isa = PBXFileReference; lastKnownFileType = text; path = main.jsbundle; sourceTree = "<group>"; };
+		1829D2A12AC4236D00334342 /* GameSphere.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = GameSphere.entitlements; path = GameSphere/GameSphere.entitlements; sourceTree = "<group>"; };
+		184136E72B1DA6D000AF6F3C /* Audiowide-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Audiowide-Regular.ttf"; path = "../assets/fonts/Audiowide-Regular.ttf"; sourceTree = "<group>"; };
+		184FFDF72ACD4654005AC3F0 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = "<group>"; };
+		184FFDF92ACD4715005AC3F0 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = "<group>"; };
+		184FFE012ACD4957005AC3F0 /* logo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = logo.png; sourceTree = "<group>"; };
+		184FFE052ACD4957005AC3F0 /* loader.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = loader.png; sourceTree = "<group>"; };
+		184FFE062ACD4957005AC3F0 /* chevron-right.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "chevron-right.png"; sourceTree = "<group>"; };
+		184FFE072ACD4957005AC3F0 /* chevron-left.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "chevron-left.png"; sourceTree = "<group>"; };
+		184FFE082ACD4957005AC3F0 /* alert-triangle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "alert-triangle.png"; sourceTree = "<group>"; };
+		184FFE092ACD4957005AC3F0 /* close.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = close.png; sourceTree = "<group>"; };
+		184FFE0D2ACD4957005AC3F0 /* bottom-vignette@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bottom-vignette@2x.png"; sourceTree = "<group>"; };
+		184FFE0E2ACD4957005AC3F0 /* pause@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pause@2x.png"; sourceTree = "<group>"; };
+		184FFE0F2ACD4957005AC3F0 /* loader-icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "loader-icon.png"; sourceTree = "<group>"; };
+		184FFE102ACD4957005AC3F0 /* play@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "play@3x.png"; sourceTree = "<group>"; };
+		184FFE112ACD4957005AC3F0 /* back@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "back@2x.png"; sourceTree = "<group>"; };
+		184FFE122ACD4957005AC3F0 /* volume@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "volume@3x.png"; sourceTree = "<group>"; };
+		184FFE132ACD4957005AC3F0 /* volume.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = volume.png; sourceTree = "<group>"; };
+		184FFE142ACD4957005AC3F0 /* expand.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = expand.png; sourceTree = "<group>"; };
+		184FFE152ACD4957005AC3F0 /* error-icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "error-icon.png"; sourceTree = "<group>"; };
+		184FFE162ACD4957005AC3F0 /* volume@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "volume@2x.png"; sourceTree = "<group>"; };
+		184FFE172ACD4957005AC3F0 /* back@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "back@3x.png"; sourceTree = "<group>"; };
+		184FFE182ACD4957005AC3F0 /* play@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "play@2x.png"; sourceTree = "<group>"; };
+		184FFE192ACD4957005AC3F0 /* pause@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pause@3x.png"; sourceTree = "<group>"; };
+		184FFE1A2ACD4957005AC3F0 /* bottom-vignette@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bottom-vignette@3x.png"; sourceTree = "<group>"; };
+		184FFE1B2ACD4957005AC3F0 /* shrink.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = shrink.png; sourceTree = "<group>"; };
+		184FFE1C2ACD4957005AC3F0 /* bottom-vignette.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bottom-vignette.png"; sourceTree = "<group>"; };
+		184FFE1D2ACD4957005AC3F0 /* shrink@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "shrink@3x.png"; sourceTree = "<group>"; };
+		184FFE1E2ACD4957005AC3F0 /* loader-icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "loader-icon@2x.png"; sourceTree = "<group>"; };
+		184FFE1F2ACD4957005AC3F0 /* pause.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pause.png; sourceTree = "<group>"; };
+		184FFE202ACD4957005AC3F0 /* loader-icon@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "loader-icon@3x.png"; sourceTree = "<group>"; };
+		184FFE212ACD4957005AC3F0 /* shrink@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "shrink@2x.png"; sourceTree = "<group>"; };
+		184FFE222ACD4957005AC3F0 /* top-vignette.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "top-vignette.png"; sourceTree = "<group>"; };
+		184FFE232ACD4957005AC3F0 /* error-icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "error-icon@2x.png"; sourceTree = "<group>"; };
+		184FFE242ACD4957005AC3F0 /* top-vignette@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "top-vignette@2x.png"; sourceTree = "<group>"; };
+		184FFE252ACD4957005AC3F0 /* expand@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "expand@2x.png"; sourceTree = "<group>"; };
+		184FFE262ACD4957005AC3F0 /* expand@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "expand@3x.png"; sourceTree = "<group>"; };
+		184FFE272ACD4957005AC3F0 /* play.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play.png; sourceTree = "<group>"; };
+		184FFE282ACD4957005AC3F0 /* back.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = back.png; sourceTree = "<group>"; };
+		184FFE292ACD4957005AC3F0 /* top-vignette@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "top-vignette@3x.png"; sourceTree = "<group>"; };
+		184FFE2A2ACD4957005AC3F0 /* error-icon@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "error-icon@3x.png"; sourceTree = "<group>"; };
+		184FFE302ACD4957005AC3F0 /* toggle-drawer-icon@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "toggle-drawer-icon@3x.png"; sourceTree = "<group>"; };
+		184FFE312ACD4957005AC3F0 /* toggle-drawer-icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "toggle-drawer-icon@2x.png"; sourceTree = "<group>"; };
+		184FFE322ACD4957005AC3F0 /* toggle-drawer-icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "toggle-drawer-icon.png"; sourceTree = "<group>"; };
+		184FFE362ACD4957005AC3F0 /* back-icon@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "back-icon@3x.png"; sourceTree = "<group>"; };
+		184FFE372ACD4957005AC3F0 /* back-icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "back-icon@2x.png"; sourceTree = "<group>"; };
+		184FFE382ACD4957005AC3F0 /* back-icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "back-icon.png"; sourceTree = "<group>"; };
+		184FFE392ACD4957005AC3F0 /* back-icon-mask.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "back-icon-mask.png"; sourceTree = "<group>"; };
+		184FFE3D2ACD4957005AC3F0 /* down.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = down.png; sourceTree = "<group>"; };
+		184FFE3E2ACD4957005AC3F0 /* close.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = close.png; sourceTree = "<group>"; };
+		184FFE412ACD4957005AC3F0 /* convert@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "convert@2x.png"; sourceTree = "<group>"; };
+		184FFE422ACD4957005AC3F0 /* pause@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pause@2x.png"; sourceTree = "<group>"; };
+		184FFE432ACD4957005AC3F0 /* walletconnect@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walletconnect@3x.png"; sourceTree = "<group>"; };
+		184FFE442ACD4957005AC3F0 /* app_logo@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "app_logo@2x.png"; sourceTree = "<group>"; };
+		184FFE452ACD4957005AC3F0 /* calendar@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "calendar@2x.png"; sourceTree = "<group>"; };
+		184FFE462ACD4957005AC3F0 /* arrow_h@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "arrow_h@3x.png"; sourceTree = "<group>"; };
+		184FFE472ACD4957005AC3F0 /* buy_token.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = buy_token.png; sourceTree = "<group>"; };
+		184FFE482ACD4957005AC3F0 /* play@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "play@3x.png"; sourceTree = "<group>"; };
+		184FFE492ACD4957005AC3F0 /* icon_more@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_more@2x.png"; sourceTree = "<group>"; };
+		184FFE4A2ACD4957005AC3F0 /* transactions.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = transactions.png; sourceTree = "<group>"; };
+		184FFE4B2ACD4957005AC3F0 /* search@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "search@2x.png"; sourceTree = "<group>"; };
+		184FFE4C2ACD4957005AC3F0 /* how_it_works_shadow@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "how_it_works_shadow@2x.png"; sourceTree = "<group>"; };
+		184FFE4D2ACD4957005AC3F0 /* icon_more.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_more.png; sourceTree = "<group>"; };
+		184FFE4E2ACD4957005AC3F0 /* bnb_coin@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bnb_coin@2x.png"; sourceTree = "<group>"; };
+		184FFE4F2ACD4957005AC3F0 /* home@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "home@2x.png"; sourceTree = "<group>"; };
+		184FFE502ACD4957005AC3F0 /* outer_rect@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "outer_rect@2x.png"; sourceTree = "<group>"; };
+		184FFE512ACD4957005AC3F0 /* reef@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "reef@2x.png"; sourceTree = "<group>"; };
+		184FFE522ACD4957005AC3F0 /* true_ownership@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "true_ownership@2x.png"; sourceTree = "<group>"; };
+		184FFE532ACD4957005AC3F0 /* reef.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = reef.png; sourceTree = "<group>"; };
+		184FFE542ACD4957005AC3F0 /* money_withdrawal@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "money_withdrawal@2x.png"; sourceTree = "<group>"; };
+		184FFE552ACD4957005AC3F0 /* filter@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "filter@3x.png"; sourceTree = "<group>"; };
+		184FFE562ACD4957005AC3F0 /* money_withdrawal@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "money_withdrawal@3x.png"; sourceTree = "<group>"; };
+		184FFE572ACD4957005AC3F0 /* filter@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "filter@2x.png"; sourceTree = "<group>"; };
+		184FFE582ACD4957005AC3F0 /* true_ownership@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "true_ownership@3x.png"; sourceTree = "<group>"; };
+		184FFE592ACD4957005AC3F0 /* download.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = download.png; sourceTree = "<group>"; };
+		184FFE5A2ACD4957005AC3F0 /* reef@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "reef@3x.png"; sourceTree = "<group>"; };
+		184FFE5B2ACD4957005AC3F0 /* game.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = game.png; sourceTree = "<group>"; };
+		184FFE5C2ACD4957005AC3F0 /* cart.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = cart.png; sourceTree = "<group>"; };
+		184FFE5D2ACD4957005AC3F0 /* outer_rect@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "outer_rect@3x.png"; sourceTree = "<group>"; };
+		184FFE5E2ACD4957005AC3F0 /* home@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "home@3x.png"; sourceTree = "<group>"; };
+		184FFE5F2ACD4957005AC3F0 /* bnb_coin@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bnb_coin@3x.png"; sourceTree = "<group>"; };
+		184FFE602ACD4957005AC3F0 /* how_it_works_shadow@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "how_it_works_shadow@3x.png"; sourceTree = "<group>"; };
+		184FFE612ACD4957005AC3F0 /* search@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "search@3x.png"; sourceTree = "<group>"; };
+		184FFE622ACD4957005AC3F0 /* developer_rewards.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = developer_rewards.png; sourceTree = "<group>"; };
+		184FFE632ACD4957005AC3F0 /* metamask.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = metamask.png; sourceTree = "<group>"; };
+		184FFE642ACD4957005AC3F0 /* icon_more@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon_more@3x.png"; sourceTree = "<group>"; };
+		184FFE652ACD4957005AC3F0 /* play@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "play@2x.png"; sourceTree = "<group>"; };
+		184FFE662ACD4957005AC3F0 /* shadow_bg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = shadow_bg.png; sourceTree = "<group>"; };
+		184FFE672ACD4957005AC3F0 /* link.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = link.png; sourceTree = "<group>"; };
+		184FFE682ACD4957005AC3F0 /* arrow_h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "arrow_h@2x.png"; sourceTree = "<group>"; };
+		184FFE692ACD4957005AC3F0 /* app_logo@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "app_logo@3x.png"; sourceTree = "<group>"; };
+		184FFE6A2ACD4957005AC3F0 /* calendar@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "calendar@3x.png"; sourceTree = "<group>"; };
+		184FFE6B2ACD4957005AC3F0 /* walletconnect@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walletconnect@2x.png"; sourceTree = "<group>"; };
+		184FFE6C2ACD4957005AC3F0 /* pause@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pause@3x.png"; sourceTree = "<group>"; };
+		184FFE6D2ACD4957005AC3F0 /* convert@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "convert@3x.png"; sourceTree = "<group>"; };
+		184FFE6E2ACD4957005AC3F0 /* roadmaps.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = roadmaps.png; sourceTree = "<group>"; };
+		184FFE6F2ACD4957005AC3F0 /* insta@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "insta@3x.png"; sourceTree = "<group>"; };
+		184FFE702ACD4957005AC3F0 /* question4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = question4.png; sourceTree = "<group>"; };
+		184FFE712ACD4957005AC3F0 /* payment_settlements@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "payment_settlements@2x.png"; sourceTree = "<group>"; };
+		184FFE722ACD4957005AC3F0 /* web_gaming_grants@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "web_gaming_grants@2x.png"; sourceTree = "<group>"; };
+		184FFE732ACD4957005AC3F0 /* invite@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "invite@3x.png"; sourceTree = "<group>"; };
+		184FFE742ACD4957005AC3F0 /* game@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "game@2x.png"; sourceTree = "<group>"; };
+		184FFE752ACD4957005AC3F0 /* money_withdrawal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = money_withdrawal.png; sourceTree = "<group>"; };
+		184FFE762ACD4957005AC3F0 /* user_onboarding@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "user_onboarding@2x.png"; sourceTree = "<group>"; };
+		184FFE772ACD4957005AC3F0 /* question21@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question21@3x.png"; sourceTree = "<group>"; };
+		184FFE782ACD4957005AC3F0 /* cart@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "cart@2x.png"; sourceTree = "<group>"; };
+		184FFE792ACD4957005AC3F0 /* fb.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = fb.png; sourceTree = "<group>"; };
+		184FFE7A2ACD4957005AC3F0 /* bnb_coin.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bnb_coin.png; sourceTree = "<group>"; };
+		184FFE7B2ACD4957005AC3F0 /* question3@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question3@3x.png"; sourceTree = "<group>"; };
+		184FFE7C2ACD4957005AC3F0 /* patricia@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "patricia@2x.png"; sourceTree = "<group>"; };
+		184FFE7D2ACD4957005AC3F0 /* download@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "download@3x.png"; sourceTree = "<group>"; };
+		184FFE7E2ACD4957005AC3F0 /* green_arrow@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "green_arrow@3x.png"; sourceTree = "<group>"; };
+		184FFE7F2ACD4957005AC3F0 /* deca.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = deca.png; sourceTree = "<group>"; };
+		184FFE802ACD4957005AC3F0 /* green_arrow@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "green_arrow@2x.png"; sourceTree = "<group>"; };
+		184FFE812ACD4957005AC3F0 /* download@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "download@2x.png"; sourceTree = "<group>"; };
+		184FFE822ACD4957005AC3F0 /* home.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = home.png; sourceTree = "<group>"; };
+		184FFE832ACD4957005AC3F0 /* question2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = question2.png; sourceTree = "<group>"; };
+		184FFE842ACD4957005AC3F0 /* how_it_works.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = how_it_works.png; sourceTree = "<group>"; };
+		184FFE852ACD4957005AC3F0 /* patricia@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "patricia@3x.png"; sourceTree = "<group>"; };
+		184FFE862ACD4957005AC3F0 /* question3@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question3@2x.png"; sourceTree = "<group>"; };
+		184FFE872ACD4957005AC3F0 /* question3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = question3.png; sourceTree = "<group>"; };
+		184FFE882ACD4957005AC3F0 /* cart@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "cart@3x.png"; sourceTree = "<group>"; };
+		184FFE892ACD4957005AC3F0 /* question21@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question21@2x.png"; sourceTree = "<group>"; };
+		184FFE8A2ACD4957005AC3F0 /* user_onboarding@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "user_onboarding@3x.png"; sourceTree = "<group>"; };
+		184FFE8B2ACD4957005AC3F0 /* flexsin.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = flexsin.png; sourceTree = "<group>"; };
+		184FFE8C2ACD4957005AC3F0 /* game@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "game@3x.png"; sourceTree = "<group>"; };
+		184FFE8D2ACD4957005AC3F0 /* invite@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "invite@2x.png"; sourceTree = "<group>"; };
+		184FFE8E2ACD4957005AC3F0 /* likes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = likes.png; sourceTree = "<group>"; };
+		184FFE8F2ACD4957005AC3F0 /* web_gaming_grants@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "web_gaming_grants@3x.png"; sourceTree = "<group>"; };
+		184FFE902ACD4957005AC3F0 /* pink_circle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pink_circle.png; sourceTree = "<group>"; };
+		184FFE912ACD4957005AC3F0 /* payment_settlements@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "payment_settlements@3x.png"; sourceTree = "<group>"; };
+		184FFE922ACD4957005AC3F0 /* invite.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = invite.png; sourceTree = "<group>"; };
+		184FFE932ACD4957005AC3F0 /* walletconnect.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = walletconnect.png; sourceTree = "<group>"; };
+		184FFE942ACD4957005AC3F0 /* insta@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "insta@2x.png"; sourceTree = "<group>"; };
+		184FFE952ACD4957005AC3F0 /* investment.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = investment.png; sourceTree = "<group>"; };
+		184FFE962ACD4957005AC3F0 /* search.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = search.png; sourceTree = "<group>"; };
+		184FFE972ACD4957005AC3F0 /* true_ownership.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = true_ownership.png; sourceTree = "<group>"; };
+		184FFE982ACD4957005AC3F0 /* trans@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "trans@2x.png"; sourceTree = "<group>"; };
+		184FFE992ACD4957005AC3F0 /* shadow@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "shadow@3x.png"; sourceTree = "<group>"; };
+		184FFE9A2ACD4957005AC3F0 /* question22.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = question22.png; sourceTree = "<group>"; };
+		184FFE9B2ACD4957005AC3F0 /* dimension11@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "dimension11@2x.png"; sourceTree = "<group>"; };
+		184FFE9C2ACD4957005AC3F0 /* patricia.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = patricia.png; sourceTree = "<group>"; };
+		184FFE9D2ACD4957005AC3F0 /* bnb_icon@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bnb_icon@3x.png"; sourceTree = "<group>"; };
+		184FFE9E2ACD4957005AC3F0 /* deca@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "deca@3x.png"; sourceTree = "<group>"; };
+		184FFE9F2ACD4957005AC3F0 /* lbank@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lbank@3x.png"; sourceTree = "<group>"; };
+		184FFEA02ACD4957005AC3F0 /* link@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "link@3x.png"; sourceTree = "<group>"; };
+		184FFEA12ACD4957005AC3F0 /* menu.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = menu.png; sourceTree = "<group>"; };
+		184FFEA22ACD4957005AC3F0 /* nft_marketplace_trading@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "nft_marketplace_trading@2x.png"; sourceTree = "<group>"; };
+		184FFEA32ACD4957005AC3F0 /* logo@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "logo@3x.png"; sourceTree = "<group>"; };
+		184FFEA42ACD4957005AC3F0 /* gsp_coin@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gsp_coin@2x.png"; sourceTree = "<group>"; };
+		184FFEA52ACD4957005AC3F0 /* question4@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question4@3x.png"; sourceTree = "<group>"; };
+		184FFEA62ACD4957005AC3F0 /* question21.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = question21.png; sourceTree = "<group>"; };
+		184FFEA72ACD4957005AC3F0 /* dimension11.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = dimension11.png; sourceTree = "<group>"; };
+		184FFEA82ACD4957005AC3F0 /* flexsin@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "flexsin@3x.png"; sourceTree = "<group>"; };
+		184FFEA92ACD4957005AC3F0 /* bg@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bg@2x.png"; sourceTree = "<group>"; };
+		184FFEAA2ACD4957005AC3F0 /* pause.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pause.png; sourceTree = "<group>"; };
+		184FFEAB2ACD4957005AC3F0 /* logo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = logo.png; sourceTree = "<group>"; };
+		184FFEAC2ACD4957005AC3F0 /* fb@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "fb@3x.png"; sourceTree = "<group>"; };
+		184FFEAD2ACD4957005AC3F0 /* fb@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "fb@2x.png"; sourceTree = "<group>"; };
+		184FFEAE2ACD4957005AC3F0 /* bg@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bg@3x.png"; sourceTree = "<group>"; };
+		184FFEAF2ACD4957005AC3F0 /* flexsin@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "flexsin@2x.png"; sourceTree = "<group>"; };
+		184FFEB02ACD4957005AC3F0 /* bnb_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bnb_icon.png; sourceTree = "<group>"; };
+		184FFEB12ACD4957005AC3F0 /* question4@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question4@2x.png"; sourceTree = "<group>"; };
+		184FFEB22ACD4957005AC3F0 /* trans.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = trans.png; sourceTree = "<group>"; };
+		184FFEB32ACD4957005AC3F0 /* gsp_coin@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gsp_coin@3x.png"; sourceTree = "<group>"; };
+		184FFEB42ACD4957005AC3F0 /* filter.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = filter.png; sourceTree = "<group>"; };
+		184FFEB52ACD4957005AC3F0 /* calendar.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = calendar.png; sourceTree = "<group>"; };
+		184FFEB62ACD4957005AC3F0 /* insta.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = insta.png; sourceTree = "<group>"; };
+		184FFEB72ACD4957005AC3F0 /* logo@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "logo@2x.png"; sourceTree = "<group>"; };
+		184FFEB82ACD4957005AC3F0 /* nft_marketplace_trading@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "nft_marketplace_trading@3x.png"; sourceTree = "<group>"; };
+		184FFEB92ACD4957005AC3F0 /* lbank@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "lbank@2x.png"; sourceTree = "<group>"; };
+		184FFEBA2ACD4957005AC3F0 /* link@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "link@2x.png"; sourceTree = "<group>"; };
+		184FFEBB2ACD4957005AC3F0 /* bnb_icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bnb_icon@2x.png"; sourceTree = "<group>"; };
+		184FFEBC2ACD4957005AC3F0 /* deca@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "deca@2x.png"; sourceTree = "<group>"; };
+		184FFEBD2ACD4957005AC3F0 /* bg123.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bg123.png; sourceTree = "<group>"; };
+		184FFEBE2ACD4957005AC3F0 /* dimension11@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "dimension11@3x.png"; sourceTree = "<group>"; };
+		184FFEBF2ACD4957005AC3F0 /* trans@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "trans@3x.png"; sourceTree = "<group>"; };
+		184FFEC02ACD4957005AC3F0 /* shadow@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "shadow@2x.png"; sourceTree = "<group>"; };
+		184FFEC12ACD4957005AC3F0 /* ourpartners_bg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ourpartners_bg.png; sourceTree = "<group>"; };
+		184FFEC22ACD4957005AC3F0 /* app_logo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = app_logo.png; sourceTree = "<group>"; };
+		184FFEC32ACD4957005AC3F0 /* metamask@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "metamask@2x.png"; sourceTree = "<group>"; };
+		184FFEC42ACD4957005AC3F0 /* investment@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "investment@3x.png"; sourceTree = "<group>"; };
+		184FFEC52ACD4957005AC3F0 /* web_partnerships@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "web_partnerships@2x.png"; sourceTree = "<group>"; };
+		184FFEC62ACD4957005AC3F0 /* question2@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question2@3x.png"; sourceTree = "<group>"; };
+		184FFEC72ACD4957005AC3F0 /* pink_circle@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pink_circle@3x.png"; sourceTree = "<group>"; };
+		184FFEC82ACD4957005AC3F0 /* small_token@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "small_token@2x.png"; sourceTree = "<group>"; };
+		184FFEC92ACD4957005AC3F0 /* green_arrow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = green_arrow.png; sourceTree = "<group>"; };
+		184FFECA2ACD4957005AC3F0 /* transactions@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "transactions@2x.png"; sourceTree = "<group>"; };
+		184FFECB2ACD4957005AC3F0 /* payment_settlements.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = payment_settlements.png; sourceTree = "<group>"; };
+		184FFECC2ACD4957005AC3F0 /* how_it_works_shadow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = how_it_works_shadow.png; sourceTree = "<group>"; };
+		184FFECD2ACD4957005AC3F0 /* gsp_coin.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = gsp_coin.png; sourceTree = "<group>"; };
+		184FFECE2ACD4957005AC3F0 /* roadmaps@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "roadmaps@2x.png"; sourceTree = "<group>"; };
+		184FFECF2ACD4957005AC3F0 /* how_it_works@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "how_it_works@3x.png"; sourceTree = "<group>"; };
+		184FFED02ACD4957005AC3F0 /* megame@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "megame@2x.png"; sourceTree = "<group>"; };
+		184FFED12ACD4957005AC3F0 /* ourpartners_bg@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ourpartners_bg@3x.png"; sourceTree = "<group>"; };
+		184FFED22ACD4957005AC3F0 /* gamesphere_membership_pass@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gamesphere_membership_pass@3x.png"; sourceTree = "<group>"; };
+		184FFED32ACD4957005AC3F0 /* menu@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "menu@2x.png"; sourceTree = "<group>"; };
+		184FFED42ACD4957005AC3F0 /* shadow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = shadow.png; sourceTree = "<group>"; };
+		184FFED52ACD4957005AC3F0 /* not_found@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "not_found@3x.png"; sourceTree = "<group>"; };
+		184FFED62ACD4957005AC3F0 /* developer_rewards@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "developer_rewards@2x.png"; sourceTree = "<group>"; };
+		184FFED72ACD4957005AC3F0 /* buy_token@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "buy_token@3x.png"; sourceTree = "<group>"; };
+		184FFED82ACD4957005AC3F0 /* question22@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question22@2x.png"; sourceTree = "<group>"; };
+		184FFED92ACD4957005AC3F0 /* convert.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = convert.png; sourceTree = "<group>"; };
+		184FFEDA2ACD4957005AC3F0 /* question22@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question22@3x.png"; sourceTree = "<group>"; };
+		184FFEDB2ACD4957005AC3F0 /* buy_token@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "buy_token@2x.png"; sourceTree = "<group>"; };
+		184FFEDC2ACD4957005AC3F0 /* developer_rewards@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "developer_rewards@3x.png"; sourceTree = "<group>"; };
+		184FFEDD2ACD4957005AC3F0 /* gamesphere_membership_pass.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = gamesphere_membership_pass.png; sourceTree = "<group>"; };
+		184FFEDE2ACD4957005AC3F0 /* not_found@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "not_found@2x.png"; sourceTree = "<group>"; };
+		184FFEDF2ACD4957005AC3F0 /* web_gaming_grants.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = web_gaming_grants.png; sourceTree = "<group>"; };
+		184FFEE02ACD4957005AC3F0 /* nft_marketplace_trading.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = nft_marketplace_trading.png; sourceTree = "<group>"; };
+		184FFEE12ACD4957005AC3F0 /* menu@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "menu@3x.png"; sourceTree = "<group>"; };
+		184FFEE22ACD4957005AC3F0 /* user_onboarding.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = user_onboarding.png; sourceTree = "<group>"; };
+		184FFEE32ACD4957005AC3F0 /* small_token.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = small_token.png; sourceTree = "<group>"; };
+		184FFEE42ACD4957005AC3F0 /* play.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = play.png; sourceTree = "<group>"; };
+		184FFEE52ACD4957005AC3F0 /* ourpartners_bg@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ourpartners_bg@2x.png"; sourceTree = "<group>"; };
+		184FFEE62ACD4957005AC3F0 /* gamesphere_membership_pass@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gamesphere_membership_pass@2x.png"; sourceTree = "<group>"; };
+		184FFEE72ACD4957005AC3F0 /* arrow_h.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = arrow_h.png; sourceTree = "<group>"; };
+		184FFEE82ACD4957005AC3F0 /* megame@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "megame@3x.png"; sourceTree = "<group>"; };
+		184FFEE92ACD4957005AC3F0 /* roadmaps@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "roadmaps@3x.png"; sourceTree = "<group>"; };
+		184FFEEA2ACD4957005AC3F0 /* how_it_works@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "how_it_works@2x.png"; sourceTree = "<group>"; };
+		184FFEEB2ACD4957005AC3F0 /* outer_rect.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = outer_rect.png; sourceTree = "<group>"; };
+		184FFEEC2ACD4957005AC3F0 /* transactions@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "transactions@3x.png"; sourceTree = "<group>"; };
+		184FFEED2ACD4957005AC3F0 /* not_found.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = not_found.png; sourceTree = "<group>"; };
+		184FFEEE2ACD4957005AC3F0 /* megame.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = megame.png; sourceTree = "<group>"; };
+		184FFEEF2ACD4957005AC3F0 /* small_token@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "small_token@3x.png"; sourceTree = "<group>"; };
+		184FFEF02ACD4957005AC3F0 /* pink_circle@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "pink_circle@2x.png"; sourceTree = "<group>"; };
+		184FFEF12ACD4957005AC3F0 /* lbank.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = lbank.png; sourceTree = "<group>"; };
+		184FFEF22ACD4957005AC3F0 /* web_partnerships.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = web_partnerships.png; sourceTree = "<group>"; };
+		184FFEF32ACD4957005AC3F0 /* question2@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "question2@2x.png"; sourceTree = "<group>"; };
+		184FFEF42ACD4957005AC3F0 /* bg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bg.png; sourceTree = "<group>"; };
+		184FFEF52ACD4957005AC3F0 /* web_partnerships@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "web_partnerships@3x.png"; sourceTree = "<group>"; };
+		184FFEF62ACD4957005AC3F0 /* investment@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "investment@2x.png"; sourceTree = "<group>"; };
+		184FFEF72ACD4957005AC3F0 /* metamask@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "metamask@3x.png"; sourceTree = "<group>"; };
+		184FFEF82ACD4A88005AC3F0 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = "<group>"; };
+		255233F1568F49C184B74B19 /* Montserrat-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Light.ttf"; path = "../assets/fonts/Montserrat-Light.ttf"; sourceTree = "<group>"; };
+		325743E443B04E6BA3695514 /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Bold.ttf"; path = "../assets/fonts/Montserrat-Bold.ttf"; sourceTree = "<group>"; };
+		36CE9893054F445BAD701415 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBold.ttf"; path = "../assets/fonts/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
+		3A7C49CEF243789AF77819B6 /* Pods-GameSphere.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GameSphere.debug.xcconfig"; path = "Target Support Files/Pods-GameSphere/Pods-GameSphere.debug.xcconfig"; sourceTree = "<group>"; };
+		3DD89A00BA080A1295208F0A /* Pods-GameSphere-GameSphereTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GameSphere-GameSphereTests.release.xcconfig"; path = "Target Support Files/Pods-GameSphere-GameSphereTests/Pods-GameSphere-GameSphereTests.release.xcconfig"; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = GameSphere/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A02D66B74B7F40AAA3342A80 /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Medium.ttf"; path = "../assets/fonts/Montserrat-Medium.ttf"; sourceTree = "<group>"; };
+		ADAEF56FDBFDC900FEA32718 /* Pods_GameSphere.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GameSphere.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B557E8F7EC2143B692EAF909 /* Pods_GameSphere_GameSphereTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GameSphere_GameSphereTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8202C437170074008D254B2 /* Pods-GameSphere.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GameSphere.release.xcconfig"; path = "Target Support Files/Pods-GameSphere/Pods-GameSphere.release.xcconfig"; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F1241E06F48E4540874EB457 /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Regular.ttf"; path = "../assets/fonts/Montserrat-Regular.ttf"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00E356EB1AD99517003FC87E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D57DB083FDA23D3694385C42 /* Pods_GameSphere_GameSphereTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				528B858E86263E3D06F4C12B /* Pods_GameSphere.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00E356EF1AD99517003FC87E /* GameSphereTests */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F21AD99517003FC87E /* GameSphereTests.m */,
+				00E356F01AD99517003FC87E /* Supporting Files */,
+			);
+			path = GameSphereTests;
+			sourceTree = "<group>";
+		};
+		00E356F01AD99517003FC87E /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				00E356F11AD99517003FC87E /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		13B07FAE1A68108700A75B9A /* GameSphere */ = {
+			isa = PBXGroup;
+			children = (
+				1829D2A12AC4236D00334342 /* GameSphere.entitlements */,
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.mm */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB71A68108700A75B9A /* main.m */,
+			);
+			name = GameSphere;
+			sourceTree = "<group>";
+		};
+		184FFDFB2ACD4957005AC3F0 /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				184FFDFC2ACD4957005AC3F0 /* node_modules */,
+				184FFE3F2ACD4957005AC3F0 /* src */,
+			);
+			path = assets;
+			sourceTree = "<group>";
+		};
+		184FFDFC2ACD4957005AC3F0 /* node_modules */ = {
+			isa = PBXGroup;
+			children = (
+				184FFDFD2ACD4957005AC3F0 /* react-native */,
+				184FFE0A2ACD4957005AC3F0 /* react-native-video-controls */,
+				184FFE2B2ACD4957005AC3F0 /* @react-navigation */,
+				184FFE3A2ACD4957005AC3F0 /* react-native-element-dropdown */,
+			);
+			path = node_modules;
+			sourceTree = "<group>";
+		};
+		184FFDFD2ACD4957005AC3F0 /* react-native */ = {
+			isa = PBXGroup;
+			children = (
+				184FFDFE2ACD4957005AC3F0 /* Libraries */,
+			);
+			path = "react-native";
+			sourceTree = "<group>";
+		};
+		184FFDFE2ACD4957005AC3F0 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				184FFDFF2ACD4957005AC3F0 /* NewAppScreen */,
+				184FFE022ACD4957005AC3F0 /* LogBox */,
+			);
+			path = Libraries;
+			sourceTree = "<group>";
+		};
+		184FFDFF2ACD4957005AC3F0 /* NewAppScreen */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE002ACD4957005AC3F0 /* components */,
+			);
+			path = NewAppScreen;
+			sourceTree = "<group>";
+		};
+		184FFE002ACD4957005AC3F0 /* components */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE012ACD4957005AC3F0 /* logo.png */,
+			);
+			path = components;
+			sourceTree = "<group>";
+		};
+		184FFE022ACD4957005AC3F0 /* LogBox */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE032ACD4957005AC3F0 /* UI */,
+			);
+			path = LogBox;
+			sourceTree = "<group>";
+		};
+		184FFE032ACD4957005AC3F0 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE042ACD4957005AC3F0 /* LogBoxImages */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		184FFE042ACD4957005AC3F0 /* LogBoxImages */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE052ACD4957005AC3F0 /* loader.png */,
+				184FFE062ACD4957005AC3F0 /* chevron-right.png */,
+				184FFE072ACD4957005AC3F0 /* chevron-left.png */,
+				184FFE082ACD4957005AC3F0 /* alert-triangle.png */,
+				184FFE092ACD4957005AC3F0 /* close.png */,
+			);
+			path = LogBoxImages;
+			sourceTree = "<group>";
+		};
+		184FFE0A2ACD4957005AC3F0 /* react-native-video-controls */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE0B2ACD4957005AC3F0 /* assets */,
+			);
+			path = "react-native-video-controls";
+			sourceTree = "<group>";
+		};
+		184FFE0B2ACD4957005AC3F0 /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE0C2ACD4957005AC3F0 /* img */,
+			);
+			path = assets;
+			sourceTree = "<group>";
+		};
+		184FFE0C2ACD4957005AC3F0 /* img */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE0D2ACD4957005AC3F0 /* bottom-vignette@2x.png */,
+				184FFE0E2ACD4957005AC3F0 /* pause@2x.png */,
+				184FFE0F2ACD4957005AC3F0 /* loader-icon.png */,
+				184FFE102ACD4957005AC3F0 /* play@3x.png */,
+				184FFE112ACD4957005AC3F0 /* back@2x.png */,
+				184FFE122ACD4957005AC3F0 /* volume@3x.png */,
+				184FFE132ACD4957005AC3F0 /* volume.png */,
+				184FFE142ACD4957005AC3F0 /* expand.png */,
+				184FFE152ACD4957005AC3F0 /* error-icon.png */,
+				184FFE162ACD4957005AC3F0 /* volume@2x.png */,
+				184FFE172ACD4957005AC3F0 /* back@3x.png */,
+				184FFE182ACD4957005AC3F0 /* play@2x.png */,
+				184FFE192ACD4957005AC3F0 /* pause@3x.png */,
+				184FFE1A2ACD4957005AC3F0 /* bottom-vignette@3x.png */,
+				184FFE1B2ACD4957005AC3F0 /* shrink.png */,
+				184FFE1C2ACD4957005AC3F0 /* bottom-vignette.png */,
+				184FFE1D2ACD4957005AC3F0 /* shrink@3x.png */,
+				184FFE1E2ACD4957005AC3F0 /* loader-icon@2x.png */,
+				184FFE1F2ACD4957005AC3F0 /* pause.png */,
+				184FFE202ACD4957005AC3F0 /* loader-icon@3x.png */,
+				184FFE212ACD4957005AC3F0 /* shrink@2x.png */,
+				184FFE222ACD4957005AC3F0 /* top-vignette.png */,
+				184FFE232ACD4957005AC3F0 /* error-icon@2x.png */,
+				184FFE242ACD4957005AC3F0 /* top-vignette@2x.png */,
+				184FFE252ACD4957005AC3F0 /* expand@2x.png */,
+				184FFE262ACD4957005AC3F0 /* expand@3x.png */,
+				184FFE272ACD4957005AC3F0 /* play.png */,
+				184FFE282ACD4957005AC3F0 /* back.png */,
+				184FFE292ACD4957005AC3F0 /* top-vignette@3x.png */,
+				184FFE2A2ACD4957005AC3F0 /* error-icon@3x.png */,
+			);
+			path = img;
+			sourceTree = "<group>";
+		};
+		184FFE2B2ACD4957005AC3F0 /* @react-navigation */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE2C2ACD4957005AC3F0 /* drawer */,
+				184FFE332ACD4957005AC3F0 /* elements */,
+			);
+			path = "@react-navigation";
+			sourceTree = "<group>";
+		};
+		184FFE2C2ACD4957005AC3F0 /* drawer */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE2D2ACD4957005AC3F0 /* src */,
+			);
+			path = drawer;
+			sourceTree = "<group>";
+		};
+		184FFE2D2ACD4957005AC3F0 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE2E2ACD4957005AC3F0 /* views */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		184FFE2E2ACD4957005AC3F0 /* views */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE2F2ACD4957005AC3F0 /* assets */,
+			);
+			path = views;
+			sourceTree = "<group>";
+		};
+		184FFE2F2ACD4957005AC3F0 /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE302ACD4957005AC3F0 /* toggle-drawer-icon@3x.png */,
+				184FFE312ACD4957005AC3F0 /* toggle-drawer-icon@2x.png */,
+				184FFE322ACD4957005AC3F0 /* toggle-drawer-icon.png */,
+			);
+			path = assets;
+			sourceTree = "<group>";
+		};
+		184FFE332ACD4957005AC3F0 /* elements */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE342ACD4957005AC3F0 /* src */,
+			);
+			path = elements;
+			sourceTree = "<group>";
+		};
+		184FFE342ACD4957005AC3F0 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE352ACD4957005AC3F0 /* assets */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		184FFE352ACD4957005AC3F0 /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE362ACD4957005AC3F0 /* back-icon@3x.png */,
+				184FFE372ACD4957005AC3F0 /* back-icon@2x.png */,
+				184FFE382ACD4957005AC3F0 /* back-icon.png */,
+				184FFE392ACD4957005AC3F0 /* back-icon-mask.png */,
+			);
+			path = assets;
+			sourceTree = "<group>";
+		};
+		184FFE3A2ACD4957005AC3F0 /* react-native-element-dropdown */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE3B2ACD4957005AC3F0 /* src */,
+			);
+			path = "react-native-element-dropdown";
+			sourceTree = "<group>";
+		};
+		184FFE3B2ACD4957005AC3F0 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE3C2ACD4957005AC3F0 /* assets */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		184FFE3C2ACD4957005AC3F0 /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE3D2ACD4957005AC3F0 /* down.png */,
+				184FFE3E2ACD4957005AC3F0 /* close.png */,
+			);
+			path = assets;
+			sourceTree = "<group>";
+		};
+		184FFE3F2ACD4957005AC3F0 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE402ACD4957005AC3F0 /* images */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		184FFE402ACD4957005AC3F0 /* images */ = {
+			isa = PBXGroup;
+			children = (
+				184FFE412ACD4957005AC3F0 /* convert@2x.png */,
+				184FFE422ACD4957005AC3F0 /* pause@2x.png */,
+				184FFE432ACD4957005AC3F0 /* walletconnect@3x.png */,
+				184FFE442ACD4957005AC3F0 /* app_logo@2x.png */,
+				184FFE452ACD4957005AC3F0 /* calendar@2x.png */,
+				184FFE462ACD4957005AC3F0 /* arrow_h@3x.png */,
+				184FFE472ACD4957005AC3F0 /* buy_token.png */,
+				184FFE482ACD4957005AC3F0 /* play@3x.png */,
+				184FFE492ACD4957005AC3F0 /* icon_more@2x.png */,
+				184FFE4A2ACD4957005AC3F0 /* transactions.png */,
+				184FFE4B2ACD4957005AC3F0 /* search@2x.png */,
+				184FFE4C2ACD4957005AC3F0 /* how_it_works_shadow@2x.png */,
+				184FFE4D2ACD4957005AC3F0 /* icon_more.png */,
+				184FFE4E2ACD4957005AC3F0 /* bnb_coin@2x.png */,
+				184FFE4F2ACD4957005AC3F0 /* home@2x.png */,
+				184FFE502ACD4957005AC3F0 /* outer_rect@2x.png */,
+				184FFE512ACD4957005AC3F0 /* reef@2x.png */,
+				184FFE522ACD4957005AC3F0 /* true_ownership@2x.png */,
+				184FFE532ACD4957005AC3F0 /* reef.png */,
+				184FFE542ACD4957005AC3F0 /* money_withdrawal@2x.png */,
+				184FFE552ACD4957005AC3F0 /* filter@3x.png */,
+				184FFE562ACD4957005AC3F0 /* money_withdrawal@3x.png */,
+				184FFE572ACD4957005AC3F0 /* filter@2x.png */,
+				184FFE582ACD4957005AC3F0 /* true_ownership@3x.png */,
+				184FFE592ACD4957005AC3F0 /* download.png */,
+				184FFE5A2ACD4957005AC3F0 /* reef@3x.png */,
+				184FFE5B2ACD4957005AC3F0 /* game.png */,
+				184FFE5C2ACD4957005AC3F0 /* cart.png */,
+				184FFE5D2ACD4957005AC3F0 /* outer_rect@3x.png */,
+				184FFE5E2ACD4957005AC3F0 /* home@3x.png */,
+				184FFE5F2ACD4957005AC3F0 /* bnb_coin@3x.png */,
+				184FFE602ACD4957005AC3F0 /* how_it_works_shadow@3x.png */,
+				184FFE612ACD4957005AC3F0 /* search@3x.png */,
+				184FFE622ACD4957005AC3F0 /* developer_rewards.png */,
+				184FFE632ACD4957005AC3F0 /* metamask.png */,
+				184FFE642ACD4957005AC3F0 /* icon_more@3x.png */,
+				184FFE652ACD4957005AC3F0 /* play@2x.png */,
+				184FFE662ACD4957005AC3F0 /* shadow_bg.png */,
+				184FFE672ACD4957005AC3F0 /* link.png */,
+				184FFE682ACD4957005AC3F0 /* arrow_h@2x.png */,
+				184FFE692ACD4957005AC3F0 /* app_logo@3x.png */,
+				184FFE6A2ACD4957005AC3F0 /* calendar@3x.png */,
+				184FFE6B2ACD4957005AC3F0 /* walletconnect@2x.png */,
+				184FFE6C2ACD4957005AC3F0 /* pause@3x.png */,
+				184FFE6D2ACD4957005AC3F0 /* convert@3x.png */,
+				184FFE6E2ACD4957005AC3F0 /* roadmaps.png */,
+				184FFE6F2ACD4957005AC3F0 /* insta@3x.png */,
+				184FFE702ACD4957005AC3F0 /* question4.png */,
+				184FFE712ACD4957005AC3F0 /* payment_settlements@2x.png */,
+				184FFE722ACD4957005AC3F0 /* web_gaming_grants@2x.png */,
+				184FFE732ACD4957005AC3F0 /* invite@3x.png */,
+				184FFE742ACD4957005AC3F0 /* game@2x.png */,
+				184FFE752ACD4957005AC3F0 /* money_withdrawal.png */,
+				184FFE762ACD4957005AC3F0 /* user_onboarding@2x.png */,
+				184FFE772ACD4957005AC3F0 /* question21@3x.png */,
+				184FFE782ACD4957005AC3F0 /* cart@2x.png */,
+				184FFE792ACD4957005AC3F0 /* fb.png */,
+				184FFE7A2ACD4957005AC3F0 /* bnb_coin.png */,
+				184FFE7B2ACD4957005AC3F0 /* question3@3x.png */,
+				184FFE7C2ACD4957005AC3F0 /* patricia@2x.png */,
+				184FFE7D2ACD4957005AC3F0 /* download@3x.png */,
+				184FFE7E2ACD4957005AC3F0 /* green_arrow@3x.png */,
+				184FFE7F2ACD4957005AC3F0 /* deca.png */,
+				184FFE802ACD4957005AC3F0 /* green_arrow@2x.png */,
+				184FFE812ACD4957005AC3F0 /* download@2x.png */,
+				184FFE822ACD4957005AC3F0 /* home.png */,
+				184FFE832ACD4957005AC3F0 /* question2.png */,
+				184FFE842ACD4957005AC3F0 /* how_it_works.png */,
+				184FFE852ACD4957005AC3F0 /* patricia@3x.png */,
+				184FFE862ACD4957005AC3F0 /* question3@2x.png */,
+				184FFE872ACD4957005AC3F0 /* question3.png */,
+				184FFE882ACD4957005AC3F0 /* cart@3x.png */,
+				184FFE892ACD4957005AC3F0 /* question21@2x.png */,
+				184FFE8A2ACD4957005AC3F0 /* user_onboarding@3x.png */,
+				184FFE8B2ACD4957005AC3F0 /* flexsin.png */,
+				184FFE8C2ACD4957005AC3F0 /* game@3x.png */,
+				184FFE8D2ACD4957005AC3F0 /* invite@2x.png */,
+				184FFE8E2ACD4957005AC3F0 /* likes.png */,
+				184FFE8F2ACD4957005AC3F0 /* web_gaming_grants@3x.png */,
+				184FFE902ACD4957005AC3F0 /* pink_circle.png */,
+				184FFE912ACD4957005AC3F0 /* payment_settlements@3x.png */,
+				184FFE922ACD4957005AC3F0 /* invite.png */,
+				184FFE932ACD4957005AC3F0 /* walletconnect.png */,
+				184FFE942ACD4957005AC3F0 /* insta@2x.png */,
+				184FFE952ACD4957005AC3F0 /* investment.png */,
+				184FFE962ACD4957005AC3F0 /* search.png */,
+				184FFE972ACD4957005AC3F0 /* true_ownership.png */,
+				184FFE982ACD4957005AC3F0 /* trans@2x.png */,
+				184FFE992ACD4957005AC3F0 /* shadow@3x.png */,
+				184FFE9A2ACD4957005AC3F0 /* question22.png */,
+				184FFE9B2ACD4957005AC3F0 /* dimension11@2x.png */,
+				184FFE9C2ACD4957005AC3F0 /* patricia.png */,
+				184FFE9D2ACD4957005AC3F0 /* bnb_icon@3x.png */,
+				184FFE9E2ACD4957005AC3F0 /* deca@3x.png */,
+				184FFE9F2ACD4957005AC3F0 /* lbank@3x.png */,
+				184FFEA02ACD4957005AC3F0 /* link@3x.png */,
+				184FFEA12ACD4957005AC3F0 /* menu.png */,
+				184FFEA22ACD4957005AC3F0 /* nft_marketplace_trading@2x.png */,
+				184FFEA32ACD4957005AC3F0 /* logo@3x.png */,
+				184FFEA42ACD4957005AC3F0 /* gsp_coin@2x.png */,
+				184FFEA52ACD4957005AC3F0 /* question4@3x.png */,
+				184FFEA62ACD4957005AC3F0 /* question21.png */,
+				184FFEA72ACD4957005AC3F0 /* dimension11.png */,
+				184FFEA82ACD4957005AC3F0 /* flexsin@3x.png */,
+				184FFEA92ACD4957005AC3F0 /* bg@2x.png */,
+				184FFEAA2ACD4957005AC3F0 /* pause.png */,
+				184FFEAB2ACD4957005AC3F0 /* logo.png */,
+				184FFEAC2ACD4957005AC3F0 /* fb@3x.png */,
+				184FFEAD2ACD4957005AC3F0 /* fb@2x.png */,
+				184FFEAE2ACD4957005AC3F0 /* bg@3x.png */,
+				184FFEAF2ACD4957005AC3F0 /* flexsin@2x.png */,
+				184FFEB02ACD4957005AC3F0 /* bnb_icon.png */,
+				184FFEB12ACD4957005AC3F0 /* question4@2x.png */,
+				184FFEB22ACD4957005AC3F0 /* trans.png */,
+				184FFEB32ACD4957005AC3F0 /* gsp_coin@3x.png */,
+				184FFEB42ACD4957005AC3F0 /* filter.png */,
+				184FFEB52ACD4957005AC3F0 /* calendar.png */,
+				184FFEB62ACD4957005AC3F0 /* insta.png */,
+				184FFEB72ACD4957005AC3F0 /* logo@2x.png */,
+				184FFEB82ACD4957005AC3F0 /* nft_marketplace_trading@3x.png */,
+				184FFEB92ACD4957005AC3F0 /* lbank@2x.png */,
+				184FFEBA2ACD4957005AC3F0 /* link@2x.png */,
+				184FFEBB2ACD4957005AC3F0 /* bnb_icon@2x.png */,
+				184FFEBC2ACD4957005AC3F0 /* deca@2x.png */,
+				184FFEBD2ACD4957005AC3F0 /* bg123.png */,
+				184FFEBE2ACD4957005AC3F0 /* dimension11@3x.png */,
+				184FFEBF2ACD4957005AC3F0 /* trans@3x.png */,
+				184FFEC02ACD4957005AC3F0 /* shadow@2x.png */,
+				184FFEC12ACD4957005AC3F0 /* ourpartners_bg.png */,
+				184FFEC22ACD4957005AC3F0 /* app_logo.png */,
+				184FFEC32ACD4957005AC3F0 /* metamask@2x.png */,
+				184FFEC42ACD4957005AC3F0 /* investment@3x.png */,
+				184FFEC52ACD4957005AC3F0 /* web_partnerships@2x.png */,
+				184FFEC62ACD4957005AC3F0 /* question2@3x.png */,
+				184FFEC72ACD4957005AC3F0 /* pink_circle@3x.png */,
+				184FFEC82ACD4957005AC3F0 /* small_token@2x.png */,
+				184FFEC92ACD4957005AC3F0 /* green_arrow.png */,
+				184FFECA2ACD4957005AC3F0 /* transactions@2x.png */,
+				184FFECB2ACD4957005AC3F0 /* payment_settlements.png */,
+				184FFECC2ACD4957005AC3F0 /* how_it_works_shadow.png */,
+				184FFECD2ACD4957005AC3F0 /* gsp_coin.png */,
+				184FFECE2ACD4957005AC3F0 /* roadmaps@2x.png */,
+				184FFECF2ACD4957005AC3F0 /* how_it_works@3x.png */,
+				184FFED02ACD4957005AC3F0 /* megame@2x.png */,
+				184FFED12ACD4957005AC3F0 /* ourpartners_bg@3x.png */,
+				184FFED22ACD4957005AC3F0 /* gamesphere_membership_pass@3x.png */,
+				184FFED32ACD4957005AC3F0 /* menu@2x.png */,
+				184FFED42ACD4957005AC3F0 /* shadow.png */,
+				184FFED52ACD4957005AC3F0 /* not_found@3x.png */,
+				184FFED62ACD4957005AC3F0 /* developer_rewards@2x.png */,
+				184FFED72ACD4957005AC3F0 /* buy_token@3x.png */,
+				184FFED82ACD4957005AC3F0 /* question22@2x.png */,
+				184FFED92ACD4957005AC3F0 /* convert.png */,
+				184FFEDA2ACD4957005AC3F0 /* question22@3x.png */,
+				184FFEDB2ACD4957005AC3F0 /* buy_token@2x.png */,
+				184FFEDC2ACD4957005AC3F0 /* developer_rewards@3x.png */,
+				184FFEDD2ACD4957005AC3F0 /* gamesphere_membership_pass.png */,
+				184FFEDE2ACD4957005AC3F0 /* not_found@2x.png */,
+				184FFEDF2ACD4957005AC3F0 /* web_gaming_grants.png */,
+				184FFEE02ACD4957005AC3F0 /* nft_marketplace_trading.png */,
+				184FFEE12ACD4957005AC3F0 /* menu@3x.png */,
+				184FFEE22ACD4957005AC3F0 /* user_onboarding.png */,
+				184FFEE32ACD4957005AC3F0 /* small_token.png */,
+				184FFEE42ACD4957005AC3F0 /* play.png */,
+				184FFEE52ACD4957005AC3F0 /* ourpartners_bg@2x.png */,
+				184FFEE62ACD4957005AC3F0 /* gamesphere_membership_pass@2x.png */,
+				184FFEE72ACD4957005AC3F0 /* arrow_h.png */,
+				184FFEE82ACD4957005AC3F0 /* megame@3x.png */,
+				184FFEE92ACD4957005AC3F0 /* roadmaps@3x.png */,
+				184FFEEA2ACD4957005AC3F0 /* how_it_works@2x.png */,
+				184FFEEB2ACD4957005AC3F0 /* outer_rect.png */,
+				184FFEEC2ACD4957005AC3F0 /* transactions@3x.png */,
+				184FFEED2ACD4957005AC3F0 /* not_found.png */,
+				184FFEEE2ACD4957005AC3F0 /* megame.png */,
+				184FFEEF2ACD4957005AC3F0 /* small_token@3x.png */,
+				184FFEF02ACD4957005AC3F0 /* pink_circle@2x.png */,
+				184FFEF12ACD4957005AC3F0 /* lbank.png */,
+				184FFEF22ACD4957005AC3F0 /* web_partnerships.png */,
+				184FFEF32ACD4957005AC3F0 /* question2@2x.png */,
+				184FFEF42ACD4957005AC3F0 /* bg.png */,
+				184FFEF52ACD4957005AC3F0 /* web_partnerships@3x.png */,
+				184FFEF62ACD4957005AC3F0 /* investment@2x.png */,
+				184FFEF72ACD4957005AC3F0 /* metamask@3x.png */,
+			);
+			path = images;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				ADAEF56FDBFDC900FEA32718 /* Pods_GameSphere.framework */,
+				B557E8F7EC2143B692EAF909 /* Pods_GameSphere_GameSphereTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				184136E72B1DA6D000AF6F3C /* Audiowide-Regular.ttf */,
+				184FFDF72ACD4654005AC3F0 /* assets */,
+				184FFDF92ACD4715005AC3F0 /* assets */,
+				184FFDFB2ACD4957005AC3F0 /* assets */,
+				184FFEF82ACD4A88005AC3F0 /* assets */,
+				1818CB7C2AC69065000FE731 /* main.jsbundle */,
+				13B07FAE1A68108700A75B9A /* GameSphere */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				00E356EF1AD99517003FC87E /* GameSphereTests */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				EC1331A43ED34780B43EB32C /* Resources */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* GameSphere.app */,
+				00E356EE1AD99517003FC87E /* GameSphereTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				3A7C49CEF243789AF77819B6 /* Pods-GameSphere.debug.xcconfig */,
+				B8202C437170074008D254B2 /* Pods-GameSphere.release.xcconfig */,
+				0FD3340E9EEBDA079A231047 /* Pods-GameSphere-GameSphereTests.debug.xcconfig */,
+				3DD89A00BA080A1295208F0A /* Pods-GameSphere-GameSphereTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		EC1331A43ED34780B43EB32C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				325743E443B04E6BA3695514 /* Montserrat-Bold.ttf */,
+				255233F1568F49C184B74B19 /* Montserrat-Light.ttf */,
+				F1241E06F48E4540874EB457 /* Montserrat-Regular.ttf */,
+				36CE9893054F445BAD701415 /* Montserrat-SemiBold.ttf */,
+				A02D66B74B7F40AAA3342A80 /* Montserrat-Medium.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00E356ED1AD99517003FC87E /* GameSphereTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "GameSphereTests" */;
+			buildPhases = (
+				AEBA4D94C1893B98340AD955 /* [CP] Check Pods Manifest.lock */,
+				00E356EA1AD99517003FC87E /* Sources */,
+				00E356EB1AD99517003FC87E /* Frameworks */,
+				00E356EC1AD99517003FC87E /* Resources */,
+				BABAA011CAFD52F7369B1F36 /* [CP] Embed Pods Frameworks */,
+				CBC9967293D46611ADF2E9AC /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00E356F51AD99517003FC87E /* PBXTargetDependency */,
+			);
+			name = GameSphereTests;
+			productName = GameSphereTests;
+			productReference = 00E356EE1AD99517003FC87E /* GameSphereTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		13B07F861A680F5B00A75B9A /* GameSphere */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "GameSphere" */;
+			buildPhases = (
+				71A42274B4F5F93AF2CF3B78 /* [CP] Check Pods Manifest.lock */,
+				FD10A7F022414F080027D42C /* Start Packager */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				BE7912A9656093104D1A6A45 /* [CP] Embed Pods Frameworks */,
+				05DA77D74B752C819452F233 /* [CP] Copy Pods Resources */,
+				2137DC550448DB8B3CF42BB8 /* [CP-User] [RNFB] Core Configuration */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GameSphere;
+			productName = GameSphere;
+			productReference = 13B07F961A680F5B00A75B9A /* GameSphere.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1210;
+				TargetAttributes = {
+					00E356ED1AD99517003FC87E = {
+						CreatedOnToolsVersion = 6.2;
+						TestTargetID = 13B07F861A680F5B00A75B9A;
+					};
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1120;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "GameSphere" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* GameSphere */,
+				00E356ED1AD99517003FC87E /* GameSphereTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00E356EC1AD99517003FC87E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				184136E92B1DA7F100AF6F3C /* assets in Resources */,
+				184136E82B1DA6D000AF6F3C /* Audiowide-Regular.ttf in Resources */,
+				1818CB7D2AC69065000FE731 /* main.jsbundle in Resources */,
+				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				5354F4AE1C614DBCBE233DAE /* Montserrat-Bold.ttf in Resources */,
+				23F65BEBC2254A41B765DF31 /* Montserrat-Light.ttf in Resources */,
+				D505B937C25B4EE7B9704F80 /* Montserrat-Regular.ttf in Resources */,
+				D63B70DFC58A436CB1896BA4 /* Montserrat-SemiBold.ttf in Resources */,
+				6E743BCFC64F47169C494EA8 /* Montserrat-Medium.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 8;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"../node_modules/react-native/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"../node_modules/react-native/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		05DA77D74B752C819452F233 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-GameSphere/Pods-GameSphere-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-GameSphere/Pods-GameSphere-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-GameSphere/Pods-GameSphere-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		2137DC550448DB8B3CF42BB8 /* [CP-User] [RNFB] Core Configuration */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "[CP-User] [RNFB] Core Configuration";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#!/usr/bin/env bash\n#\n# Copyright (c) 2016-present Invertase Limited & Contributors\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this library except in compliance with the License.\n# You may obtain a copy of the License at\n#\n#   http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n#\nset -e\n\n_MAX_LOOKUPS=2;\n_SEARCH_RESULT=''\n_RN_ROOT_EXISTS=''\n_CURRENT_LOOKUPS=1\n_JSON_ROOT=\"'react-native'\"\n_JSON_FILE_NAME='firebase.json'\n_JSON_OUTPUT_BASE64='e30=' # { }\n_CURRENT_SEARCH_DIR=${PROJECT_DIR}\n_PLIST_BUDDY=/usr/libexec/PlistBuddy\n_TARGET_PLIST=\"${BUILT_PRODUCTS_DIR}/${INFOPLIST_PATH}\"\n_DSYM_PLIST=\"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist\"\n\n# plist arrays\n_PLIST_ENTRY_KEYS=()\n_PLIST_ENTRY_TYPES=()\n_PLIST_ENTRY_VALUES=()\n\nfunction setPlistValue {\n  echo \"info:      setting plist entry '$1' of type '$2' in file '$4'\"\n  ${_PLIST_BUDDY} -c \"Add :$1 $2 '$3'\" $4 || echo \"info:      '$1' already exists\"\n}\n\nfunction getFirebaseJsonKeyValue () {\n  if [[ ${_RN_ROOT_EXISTS} ]]; then\n    ruby -Ku -e \"require 'rubygems';require 'json'; output=JSON.parse('$1'); puts output[$_JSON_ROOT]['$2']\"\n  else\n    echo \"\"\n  fi;\n}\n\nfunction jsonBoolToYesNo () {\n  if [[ $1 == \"false\" ]]; then\n    echo \"NO\"\n  elif [[ $1 == \"true\" ]]; then\n    echo \"YES\"\n  else echo \"NO\"\n  fi\n}\n\necho \"info: -> RNFB build script started\"\necho \"info: 1) Locating ${_JSON_FILE_NAME} file:\"\n\nif [[ -z ${_CURRENT_SEARCH_DIR} ]]; then\n  _CURRENT_SEARCH_DIR=$(pwd)\nfi;\n\nwhile true; do\n  _CURRENT_SEARCH_DIR=$(dirname \"$_CURRENT_SEARCH_DIR\")\n  if [[ \"$_CURRENT_SEARCH_DIR\" == \"/\" ]] || [[ ${_CURRENT_LOOKUPS} -gt ${_MAX_LOOKUPS} ]]; then break; fi;\n  echo \"info:      ($_CURRENT_LOOKUPS of $_MAX_LOOKUPS) Searching in '$_CURRENT_SEARCH_DIR' for a ${_JSON_FILE_NAME} file.\"\n  _SEARCH_RESULT=$(find \"$_CURRENT_SEARCH_DIR\" -maxdepth 2 -name ${_JSON_FILE_NAME} -print | /usr/bin/head -n 1)\n  if [[ ${_SEARCH_RESULT} ]]; then\n    echo \"info:      ${_JSON_FILE_NAME} found at $_SEARCH_RESULT\"\n    break;\n  fi;\n  _CURRENT_LOOKUPS=$((_CURRENT_LOOKUPS+1))\ndone\n\nif [[ ${_SEARCH_RESULT} ]]; then\n  _JSON_OUTPUT_RAW=$(cat \"${_SEARCH_RESULT}\")\n  _RN_ROOT_EXISTS=$(ruby -Ku -e \"require 'rubygems';require 'json'; output=JSON.parse('$_JSON_OUTPUT_RAW'); puts output[$_JSON_ROOT]\" || echo '')\n\n  if [[ ${_RN_ROOT_EXISTS} ]]; then\n    if ! python3 --version >/dev/null 2>&1; then echo \"python3 not found, firebase.json file processing error.\" && exit 1; fi\n    _JSON_OUTPUT_BASE64=$(python3 -c 'import json,sys,base64;print(base64.b64encode(bytes(json.dumps(json.loads(open('\"'${_SEARCH_RESULT}'\"', '\"'rb'\"').read())['${_JSON_ROOT}']), '\"'utf-8'\"')).decode())' || echo \"e30=\")\n  fi\n\n  _PLIST_ENTRY_KEYS+=(\"firebase_json_raw\")\n  _PLIST_ENTRY_TYPES+=(\"string\")\n  _PLIST_ENTRY_VALUES+=(\"$_JSON_OUTPUT_BASE64\")\n\n  # config.app_data_collection_default_enabled\n  _APP_DATA_COLLECTION_ENABLED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"app_data_collection_default_enabled\")\n  if [[ $_APP_DATA_COLLECTION_ENABLED ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseDataCollectionDefaultEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_APP_DATA_COLLECTION_ENABLED\")\")\n  fi\n\n  # config.analytics_auto_collection_enabled\n  _ANALYTICS_AUTO_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_auto_collection_enabled\")\n  if [[ $_ANALYTICS_AUTO_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FIREBASE_ANALYTICS_COLLECTION_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AUTO_COLLECTION\")\")\n  fi\n\n  # config.analytics_collection_deactivated\n  _ANALYTICS_DEACTIVATED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_collection_deactivated\")\n  if [[ $_ANALYTICS_DEACTIVATED ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_DEACTIVATED\")\")\n  fi\n\n  # config.analytics_idfv_collection_enabled\n  _ANALYTICS_IDFV_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_idfv_collection_enabled\")\n  if [[ $_ANALYTICS_IDFV_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_IDFV_COLLECTION_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_IDFV_COLLECTION\")\")\n  fi\n\n  # config.analytics_default_allow_ad_personalization_signals\n  _ANALYTICS_PERSONALIZATION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_default_allow_ad_personalization_signals\")\n  if [[ $_ANALYTICS_PERSONALIZATION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_PERSONALIZATION_SIGNALS\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_PERSONALIZATION\")\")\n  fi\n\n  # config.analytics_registration_with_ad_network_enabled\n  _ANALYTICS_REGISTRATION_WITH_AD_NETWORK=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"google_analytics_registration_with_ad_network_enabled\")\n  if [[ $_ANALYTICS_REGISTRATION_WITH_AD_NETWORK ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_REGISTRATION_WITH_AD_NETWORK_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_REGISTRATION_WITH_AD_NETWORK\")\")\n  fi\n\n  # config.google_analytics_automatic_screen_reporting_enabled\n  _ANALYTICS_AUTO_SCREEN_REPORTING=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"google_analytics_automatic_screen_reporting_enabled\")\n  if [[ $_ANALYTICS_AUTO_SCREEN_REPORTING ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseAutomaticScreenReportingEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AUTO_SCREEN_REPORTING\")\")\n  fi\n\n  # config.perf_auto_collection_enabled\n  _PERF_AUTO_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"perf_auto_collection_enabled\")\n  if [[ $_PERF_AUTO_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"firebase_performance_collection_enabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_PERF_AUTO_COLLECTION\")\")\n  fi\n\n  # config.perf_collection_deactivated\n  _PERF_DEACTIVATED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"perf_collection_deactivated\")\n  if [[ $_PERF_DEACTIVATED ]]; then\n    _PLIST_ENTRY_KEYS+=(\"firebase_performance_collection_deactivated\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_PERF_DEACTIVATED\")\")\n  fi\n\n  # config.messaging_auto_init_enabled\n  _MESSAGING_AUTO_INIT=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"messaging_auto_init_enabled\")\n  if [[ $_MESSAGING_AUTO_INIT ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseMessagingAutoInitEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_MESSAGING_AUTO_INIT\")\")\n  fi\n\n  # config.in_app_messaging_auto_colllection_enabled\n  _FIAM_AUTO_INIT=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"in_app_messaging_auto_collection_enabled\")\n  if [[ $_FIAM_AUTO_INIT ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseInAppMessagingAutomaticDataCollectionEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_FIAM_AUTO_INIT\")\")\n  fi\n\n  # config.app_check_token_auto_refresh\n  _APP_CHECK_TOKEN_AUTO_REFRESH=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"app_check_token_auto_refresh\")\n  if [[ $_APP_CHECK_TOKEN_AUTO_REFRESH ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseAppCheckTokenAutoRefreshEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_APP_CHECK_TOKEN_AUTO_REFRESH\")\")\n  fi\n\n  # config.crashlytics_disable_auto_disabler - undocumented for now - mainly for debugging, document if becomes useful\n  _CRASHLYTICS_AUTO_DISABLE_ENABLED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"crashlytics_disable_auto_disabler\")\n  if [[ $_CRASHLYTICS_AUTO_DISABLE_ENABLED == \"true\" ]]; then\n    echo \"Disabled Crashlytics auto disabler.\" # do nothing\n  else\n    _PLIST_ENTRY_KEYS+=(\"FirebaseCrashlyticsCollectionEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"NO\")\n  fi\nelse\n  _PLIST_ENTRY_KEYS+=(\"firebase_json_raw\")\n  _PLIST_ENTRY_TYPES+=(\"string\")\n  _PLIST_ENTRY_VALUES+=(\"$_JSON_OUTPUT_BASE64\")\n  echo \"warning:   A firebase.json file was not found, whilst this file is optional it is recommended to include it to configure firebase services in React Native Firebase.\"\nfi;\n\necho \"info: 2) Injecting Info.plist entries: \"\n\n# Log out the keys we're adding\nfor i in \"${!_PLIST_ENTRY_KEYS[@]}\"; do\n  echo \"    ->  $i) ${_PLIST_ENTRY_KEYS[$i]}\" \"${_PLIST_ENTRY_TYPES[$i]}\" \"${_PLIST_ENTRY_VALUES[$i]}\"\ndone\n\nfor plist in \"${_TARGET_PLIST}\" \"${_DSYM_PLIST}\" ; do\n  if [[ -f \"${plist}\" ]]; then\n\n    # paths with spaces break the call to setPlistValue. temporarily modify\n    # the shell internal field separator variable (IFS), which normally\n    # includes spaces, to consist only of line breaks\n    oldifs=$IFS\n    IFS=\"\n\"\n\n    for i in \"${!_PLIST_ENTRY_KEYS[@]}\"; do\n      setPlistValue \"${_PLIST_ENTRY_KEYS[$i]}\" \"${_PLIST_ENTRY_TYPES[$i]}\" \"${_PLIST_ENTRY_VALUES[$i]}\" \"${plist}\"\n    done\n\n    # restore the original internal field separator value\n    IFS=$oldifs\n  else\n    echo \"warning:   A Info.plist build output file was not found (${plist})\"\n  fi\ndone\n\necho \"info: <- RNFB build script finished\"\n";
+		};
+		71A42274B4F5F93AF2CF3B78 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-GameSphere-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		AEBA4D94C1893B98340AD955 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-GameSphere-GameSphereTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BABAA011CAFD52F7369B1F36 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-GameSphere-GameSphereTests/Pods-GameSphere-GameSphereTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-GameSphere-GameSphereTests/Pods-GameSphere-GameSphereTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-GameSphere-GameSphereTests/Pods-GameSphere-GameSphereTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BE7912A9656093104D1A6A45 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-GameSphere/Pods-GameSphere-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-GameSphere/Pods-GameSphere-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-GameSphere/Pods-GameSphere-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		CBC9967293D46611ADF2E9AC /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-GameSphere-GameSphereTests/Pods-GameSphere-GameSphereTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-GameSphere-GameSphereTests/Pods-GameSphere-GameSphereTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-GameSphere-GameSphereTests/Pods-GameSphere-GameSphereTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FD10A7F022414F080027D42C /* Start Packager */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Start Packager";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export RCT_METRO_PORT=\"${RCT_METRO_PORT:=8081}\"\necho \"export RCT_METRO_PORT=${RCT_METRO_PORT}\" > \"${SRCROOT}/../node_modules/react-native/scripts/.packager.env\"\nif [ -z \"${RCT_NO_LAUNCH_PACKAGER+xxx}\" ] ; then\n  if nc -w 5 -z localhost ${RCT_METRO_PORT} ; then\n    if ! curl -s \"http://localhost:${RCT_METRO_PORT}/status\" | grep -q \"packager-status:running\" ; then\n      echo \"Port ${RCT_METRO_PORT} already in use, packager is either not running or not running correctly\"\n      exit 2\n    fi\n  else\n    open \"$SRCROOT/../node_modules/react-native/scripts/launchPackager.command\" || echo \"Can't start packager automatically\"\n  fi\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00E356EA1AD99517003FC87E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00E356F31AD99517003FC87E /* GameSphereTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */,
+				13B07FC11A68108700A75B9A /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00E356F51AD99517003FC87E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 13B07F861A680F5B00A75B9A /* GameSphere */;
+			targetProxy = 00E356F41AD99517003FC87E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00E356F61AD99517003FC87E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0FD3340E9EEBDA079A231047 /* Pods-GameSphere-GameSphereTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = GameSphereTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GameSphere.app/GameSphere";
+			};
+			name = Debug;
+		};
+		00E356F71AD99517003FC87E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3DD89A00BA080A1295208F0A /* Pods-GameSphere-GameSphereTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COPY_PHASE_STRIP = NO;
+				INFOPLIST_FILE = GameSphereTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GameSphere.app/GameSphere";
+			};
+			name = Release;
+		};
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3A7C49CEF243789AF77819B6 /* Pods-GameSphere.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = GameSphere/GameSphere.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = HNJFH6B425;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = GameSphere/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gamesphere;
+				PRODUCT_NAME = GameSphere;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = com.gamesphere;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B8202C437170074008D254B2 /* Pods-GameSphere.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = GameSphere/GameSphere.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = HNJFH6B425;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = GameSphere/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gamesphere;
+				PRODUCT_NAME = GameSphere;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = com.gamesphere;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Distribution: Flexsin Technologies Private Limited (6PECE4UB2Z)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution: Flexsin Technologies Private Limited (6PECE4UB2Z)";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+				);
+				PROVISIONING_PROFILE_SPECIFIER = "Flexsin Development";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Distribution: Flexsin Technologies Private Limited (6PECE4UB2Z)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution: Flexsin Technologies Private Limited (6PECE4UB2Z)";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "GameSphereTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00E356F61AD99517003FC87E /* Debug */,
+				00E356F71AD99517003FC87E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "GameSphere" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "GameSphere" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

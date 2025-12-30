@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Android
+android/.gradle
+android/local.properties
+android/app/build
+android/build
+
+# iOS
+ios/Pods
+ios/build
+*.xcworkspace
+
+# Metro
+.metro-health-check*
+
+# Misc
+.env
